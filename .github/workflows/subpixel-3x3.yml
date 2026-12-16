@@ -23,7 +23,7 @@ on:
     branches:
       - 'subpixel/**'
       - 'sun/120-subpixel-preview'
-      - 'main'
+      - 'rough.framebuffer'
     paths:
       - 'subpixel/**'
       - 'Makefile'
